@@ -33,11 +33,11 @@ I offer consulting on **AI adoption**, **Serverless architecture**, **Platform E
 ## ✍️ Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [2026 in Review: What Engineers Must Know for 2027](https://ranthebuilder.cloud/blog/2026-in-review-what-engineers-must-know-for-2027/)
 - [AWS re:Invent 2026: Top Announcements and Takeaways](https://ranthebuilder.cloud/blog/aws-re-invent-2026-top-announcements-and-takeaways/)
 - [AWS pre:Invent 2026: Top Announcements and Takeaways](https://ranthebuilder.cloud/blog/aws-pre-invent-2026-top-announcements-and-takeaways/)
 - [Distributed Load Testing on AWS: Lessons from Real Scale](https://ranthebuilder.cloud/blog/distributed-load-testing-on-aws-lessons-from-real-scale/)
 - [AWS Emulator: First Impressions From a Real Serverless App](https://ranthebuilder.cloud/blog/aws-emulator-first-impressions-from-a-real-serverless-app/)
-- [What Is AWS Lambda in 2026? 5 Flavors Explained](https://ranthebuilder.cloud/blog/what-is-aws-lambda-in-2026-5-flavors-explained/)
 <!-- BLOG-POST-LIST:END -->
 
 → [See all posts](https://ranthebuilder.cloud/blog/)
